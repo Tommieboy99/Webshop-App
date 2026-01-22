@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Apple Pie",
+    "price": 9.99,
+    "image": "/images/apple-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Cake",
+    "price": 7.99,
+    "image": "/images/chocolate-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 3,
+    "name": "Carrot Cake",
+    "price": 7.99,
+    "image": "/images/strawberry-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 4,
+    "name": "Lemon Pie",
+    "price": 9.99,
+    "image": "/images/lemon-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 5,
+    "name": "Lime Pie",
+    "price": 9.99,
+    "image": "/images/lime-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 6,
+    "name": "Tiramisu",
+    "price": 9.99,
+    "image": "/images/tiramisu.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 7,
+    "name": "Blueberry Pie",
+    "price": 8.99,
+    "image": "/images/blueberry-pie.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 8,
+    "name": "Red Velvet Cake",
+    "price": 9.99,
+    "image": "/images/red-velvet-cake.jpg",
+    "description": "A Nice Product"
+  },
+  {
+    "id": 9,
+    "name": "Carrot Cake",
+    "price": 5.99,
+    "image": "/images/carrot-cake.jpg",
+    "description": "A Nice Product"
+  }
+]

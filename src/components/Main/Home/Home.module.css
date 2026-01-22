@@ -1,0 +1,30 @@
+
+.cta  {
+    position: absolute;
+    bottom: 1.5rem;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.ctaLink {
+    color: black;
+    text-decoration: none;
+    background: white;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+picture img {
+    width: 100%;
+    display: block;        
+}
+
+.heroWrapper {
+    position: relative;
+}
+
+.stickyWrapper {
+    position: sticky;
+    bottom: 0;
+}
